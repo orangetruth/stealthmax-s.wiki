@@ -1,4 +1,3 @@
-# Heatset Inserts
 ### 1. `0a.1_BackPanelMount_BPM.stl`
 insert 2 into the back panel mount
 ![image](https://github.com/user-attachments/assets/c151b740-9e0e-4e2f-96f6-efc061714259)
