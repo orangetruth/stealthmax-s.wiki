@@ -1,0 +1,1 @@
+This is a WIP assembly guide for the back panel mount version of the [StealthMax S](https://github.com/nevermore3d/StealthMax/tree/main/assets/_unsorted/Stealthmax_S) based on the files as of November 11, 2024
